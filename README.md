@@ -1,6 +1,6 @@
 <h1 align="center">The Sunshine Trail</h1>
 
-> **Archived.** I'm not working on this project anymore.
+> **Archived.** The map is finished and the site is still up, but I'm not developing it anymore. In December 2026 I cut back to the projects I'm actively working on, and this wasn't one of them.
 
 <p align="center">
   <strong>Mountain communities. Outdoor adventures. Cold beer.</strong>
